@@ -13,12 +13,13 @@ export const portfolioContent = {
   ] satisfies PortfolioStat[],
   projects: [
     {
-      id: "proj-1",
+      id: "public/images/portofolio/proj-1.png",
       category: "WEBSITE",
       title: "Website Company Profile & Katalog",
       clientYear: "Klien Korporat · 2026",
       summary:
         "Perancangan ulang website responsif dengan struktur informasi ringkas dan integrasi WhatsApp langsung.",
+      image: "/images/portofolio/proj-1.png",
       gradient:
         "radial-gradient(circle at 22% 22%, #FF6B3D 0%, rgba(255,107,61,0) 48%), radial-gradient(circle at 80% 78%, #EC3A8C 0%, rgba(236,58,140,0) 52%), rgba(255,255,255,0.06)",
     },

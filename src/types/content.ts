@@ -91,6 +91,7 @@ export type PortfolioProject = {
   title: string;
   clientYear: string;
   summary: string;
+  image?: string;
   gradient: string;
 };
 

@@ -11,7 +11,7 @@ export const aboutContent = {
     "Kami melayani pembuatan website, desain grafis, dan dokumentasi, dan tumbuh bersama setiap klien yang mempercayakan brand-nya kepada kami.",
   ],
   stats: [
-    { label: "BERDIRI", value: "2024" },
+    { label: "BERDIRI", value: "2026" },
     { label: "BASIS", value: "Indonesia" },
     { label: "LAYANAN", value: "Web · Desain · Dokumentasi" },
   ] satisfies MetaStat[],

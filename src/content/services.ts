@@ -176,6 +176,6 @@ export const documentationServiceContent: ServiceDetail = {
   specs: [
     { label: "FORMAT SERAHAN", value: "Foto HD · Video HD / Full HD" },
     { label: "DURASI KERJA", value: "3 – 10 hari kerja editing" },
-    { label: "WILAYAH LAYANAN", value: "Jabodetabek & luar kota" },
+    { label: "WILAYAH LAYANAN", value: "Sukabumi & sekitarnya" },
   ],
 };

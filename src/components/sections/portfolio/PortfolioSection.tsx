@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import {
   AnimatedCounter,
@@ -101,7 +102,16 @@ export function PortfolioSection() {
                 key={project.id}
                 className="relative min-h-[176px] overflow-hidden rounded-[18px]"
                 style={{ background: project.gradient }}
-              >
+              > 
+               {project.image && (
+                  <Image
+                    src={project.image}
+                    alt={project.title}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 640px) 100vw, 50vw"
+                  />
+                )}
                 <div className="flex h-full flex-col justify-end bg-gradient-to-t from-[#0F1B22]/95 via-[#0F1B22]/55 to-transparent p-[18px] pt-9">
                   <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-foreground/90">
                     {project.category}
