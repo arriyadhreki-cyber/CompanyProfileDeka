@@ -57,7 +57,7 @@ export const servicesOverviewContent = {
       description:
         "Foto dan video yang merekam momen dan menguatkan cerita brand.",
       bullets: [
-        "Foto produk dan kegiatan",
+        "Foto kegiatan",
         "Video profil dan konten reels",
         "Liputan acara dan editing",
       ],
@@ -163,13 +163,11 @@ export const documentationServiceContent: ServiceDetail = {
   description:
     "Foto dan video berkualitas membuat brand lebih hidup dan meyakinkan. Kami merekam, mengolah, dan menyiapkannya untuk berbagai kanal.",
   features: [
-    "Foto produk",
     "Foto kegiatan & acara",
     "Video profil perusahaan",
     "Konten reels & video pendek",
     "Liputan acara",
     "Editing & color grading",
-    "Pengambilan gambar udara",
     "Subtitle & musik latar",
   ],
   checkColor: "#5FD6F2",

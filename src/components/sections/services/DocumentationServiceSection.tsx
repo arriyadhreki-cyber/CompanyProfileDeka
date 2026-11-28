@@ -22,15 +22,6 @@ const clipPresets = [
       "radial-gradient(circle at 30% 30%, #FFB300 0%, rgba(255,179,0,0) 60%), rgba(255,255,255,0.06)",
   },
   {
-    id: "produk",
-    label: "FOTO PRODUK",
-    durationSec: 30,
-    backdrop:
-      "radial-gradient(circle at 30% 30%, #FFB300 0%, rgba(255,179,0,0) 52%), radial-gradient(circle at 75% 75%, #EC3A8C 0%, rgba(236,58,140,0) 55%), rgba(255,255,255,0.06)",
-    thumb:
-      "radial-gradient(circle at 70% 30%, #EC3A8C 0%, rgba(236,58,140,0) 60%), rgba(255,255,255,0.06)",
-  },
-  {
     id: "reels",
     label: "KONTEN REELS",
     durationSec: 25,

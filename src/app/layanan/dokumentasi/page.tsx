@@ -5,7 +5,7 @@ import { DocumentationServiceSection } from "@/components/sections/services/Docu
 export const metadata: Metadata = {
   title: "Layanan Dokumentasi",
   description:
-    "Layanan foto produk, foto kegiatan, video profil perusahaan, konten reels, liputan acara, dan editing profesional.",
+    "Layanan foto kegiatan, video profil perusahaan, konten reels, liputan acara, dan editing profesional.",
 };
 
 export default function LayananDokumentasiPage() {

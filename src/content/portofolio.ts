@@ -13,7 +13,7 @@ export const portfolioContent = {
   ] satisfies PortfolioStat[],
   projects: [
     {
-      id: "public/images/portofolio/proj-1.png",
+      id: "proj-1",
       category: "WEBSITE",
       title: "Website Company Profile & Katalog",
       clientYear: "Klien Korporat · 2026",
@@ -36,7 +36,7 @@ export const portfolioContent = {
     {
       id: "proj-3",
       category: "DOKUMENTASI",
-      title: "Video Profil & Foto Produk Studio",
+      title: "Video Profil & Foto Studio",
       clientYear: "UMKM Fashion · 2025",
       summary:
         "Produksi video profil 90 detik, foto katalog studio, serta paket reels vertikal untuk kampanye peluncuran.",
