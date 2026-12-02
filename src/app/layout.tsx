@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     images: ["/images/logo-deka.png"],
   },
   icons: {
-    icon: "/images/logo-deka.png",
+    icon: "/images/logo-icon.png",
   },
 };
 

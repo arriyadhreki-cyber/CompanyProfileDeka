@@ -1,14 +1,14 @@
-import { Pill } from "@/components/ui/Pill";
-
 export function PageBadge({
-  number,
   label,
 }: {
-  number: string;
-  label: string;
+  number?: string;
+  label?: string;
 }) {
   return (
-    <div className="mb-7 flex flex-wrap items-center justify-between gap-3">
+    <div
+      aria-label={label ? `${label} — DEKA CREATIVELY` : undefined}
+      className="mb-7 flex flex-wrap items-center justify-between gap-3"
+    >
       <div className="flex items-center gap-3.5">
         <div className="relative h-[34px] w-[36px] flex-none overflow-hidden">
           <img
@@ -22,13 +22,6 @@ export function PageBadge({
           DEKA CREATIVELY
         </span>
       </div>
-
-      <Pill>
-        <span className="sr-only">{label} — </span>
-        <span>COMPANY PROFILE 2026</span>
-        <span aria-hidden="true">·</span>
-        <span className="tabular-nums text-foreground">{number} / 10</span>
-      </Pill>
     </div>
   );
 }

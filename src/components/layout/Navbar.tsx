@@ -31,14 +31,12 @@ export function Navbar() {
           className="flex items-center gap-3 text-[13px] font-semibold tracking-[0.26em] text-foreground"
           href="/"
         >
-          <span className="relative h-[30px] w-[32px] flex-none overflow-hidden">
-            <img
-              alt=""
-              aria-hidden="true"
-              className="absolute -left-[23px] -top-[20px] w-[80px] max-w-none mix-blend-screen"
-              src="/images/logo-deka.png"
-            />
-          </span>
+          <img
+            alt=""
+            aria-hidden="true"
+            className="h-7 w-auto flex-none object-contain"
+            src="/images/logo-icon.png"
+          />
           <span>{site.name}</span>
         </Link>
 
@@ -123,7 +121,7 @@ export function Navbar() {
                           className={cn(
                             "flex items-center justify-between rounded-lg px-3 py-2 text-sm text-muted transition-colors hover:bg-white/[0.06] hover:text-foreground",
                             pathname === child.href &&
-                              "bg-white/[0.08] text-foreground"
+                            "bg-white/[0.08] text-foreground"
                           )}
                           href={child.href}
                         >

@@ -1,8 +1,6 @@
 import type { ReactNode } from "react";
 import { ParallaxOrb } from "@/components/motion";
 import { cn } from "@/lib/cn";
-import { PageBadge } from "./PageBadge";
-import { PageNav } from "./PageNav";
 
 export type PageGlowVariant =
   | "tentang"
@@ -117,9 +115,7 @@ export function PageShell({
       />
 
       <div className="relative mx-auto flex min-h-[calc(100dvh-10rem)] max-w-[1136px] flex-col">
-        <PageBadge label={label} number={number} />
         <div className="flex flex-1 flex-col">{children}</div>
-        <PageNav current={currentHref} />
       </div>
     </section>
   );

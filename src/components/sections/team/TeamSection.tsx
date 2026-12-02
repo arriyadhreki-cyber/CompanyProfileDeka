@@ -87,8 +87,8 @@ export function TeamSection() {
             member.kind === "founder"
               ? null
               : teamContent.divisions[
-                  member.divisionId as DivisionKey
-                ];
+              member.divisionId as DivisionKey
+              ];
 
           return (
             <ScrollReveal
@@ -106,11 +106,10 @@ export function TeamSection() {
               >
                 <GlassCard
                   interactive={false}
-                  className={`h-fit overflow-hidden transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                    isActive
-                      ? "border-white/30 shadow-[0_12px_40px_rgba(27,192,232,0.12)]"
-                      : "hover:-translate-y-1"
-                  }`}
+                  className={`h-fit overflow-hidden transition-[border-color,box-shadow,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${isActive
+                    ? "border-white/30 shadow-[0_12px_40px_rgba(27,192,232,0.12)]"
+                    : "hover:-translate-y-1"
+                    }`}
                 >
 
                   {/* CARD HEADER */}
@@ -143,11 +142,10 @@ export function TeamSection() {
 
                       <span
                         aria-hidden="true"
-                        className={`shrink-0 text-lg text-muted transition-transform duration-500 ${
-                          isActive
-                            ? "rotate-45 text-foreground"
-                            : "group-hover/card:translate-x-1 group-hover/card:-translate-y-1"
-                        }`}
+                        className={`shrink-0 text-lg text-muted transition-transform duration-500 ${isActive
+                          ? "rotate-45 text-foreground"
+                          : "group-hover/card:translate-x-1 group-hover/card:-translate-y-1"
+                          }`}
                       >
                         ↗
                       </span>
@@ -172,20 +170,18 @@ export function TeamSection() {
                   {/* EXPANDABLE PROFILE */}
                   <div
                     aria-hidden={!isActive}
-                    className={`grid transition-[grid-template-rows,opacity] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                      isActive
-                        ? "grid-rows-[1fr] opacity-100"
-                        : "pointer-events-none grid-rows-[0fr] opacity-0"
-                    }`}
+                    className={`grid transition-[grid-template-rows,opacity] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${isActive
+                      ? "grid-rows-[1fr] opacity-100"
+                      : "pointer-events-none grid-rows-[0fr] opacity-0"
+                      }`}
                   >
                     <div className="min-h-0 overflow-hidden">
 
                       <div
-                        className={`border-t border-white/10 px-6 pb-6 pt-5 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                          isActive
-                            ? "translate-y-0"
-                            : "-translate-y-3"
-                        }`}
+                        className={`border-t border-white/10 px-6 pb-6 pt-5 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${isActive
+                          ? "translate-y-0"
+                          : "-translate-y-3"
+                          }`}
                       >
 
                         {/* FOUNDER PROFILE */}

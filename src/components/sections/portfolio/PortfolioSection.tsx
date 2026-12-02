@@ -31,8 +31,8 @@ export function PortfolioSection() {
     selectedCategory === "SEMUA"
       ? portfolioContent.projects
       : portfolioContent.projects.filter(
-          (p) => p.category === selectedCategory
-        );
+        (p) => p.category === selectedCategory
+      );
 
   return (
     <div className="flex flex-1 flex-col justify-between gap-6">
@@ -102,8 +102,8 @@ export function PortfolioSection() {
                 key={project.id}
                 className="relative min-h-[176px] overflow-hidden rounded-[18px]"
                 style={{ background: project.gradient }}
-              > 
-               {project.image && (
+              >
+                {project.image && (
                   <Image
                     src={project.image}
                     alt={project.title}

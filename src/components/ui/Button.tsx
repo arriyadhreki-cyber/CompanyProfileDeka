@@ -67,9 +67,9 @@ export function Button(props: ButtonProps) {
   const gradientStyle =
     variant === "gradient"
       ? {
-          backgroundImage:
-            "linear-gradient(90deg, #FFB300 0%, #FF6B3D 25%, #EC3A8C 55%, #8A6BF0 80%, #1BC0E8 100%)",
-        }
+        backgroundImage:
+          "linear-gradient(90deg, #FFB300 0%, #FF6B3D 25%, #EC3A8C 55%, #8A6BF0 80%, #1BC0E8 100%)",
+      }
       : undefined;
 
   if (props.href !== undefined) {
